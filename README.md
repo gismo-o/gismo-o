@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rounded&color=0%3A17132B%2C50%3A312E81%2C100%3A6D28D9&height=95&section=header&text=Gizem%20%C4%B0layda%20Koz&fontSize=34&fontColor=ffffff&fontAlignY=42&desc=Computer%20Engineer&descSize=20&descAlignY=75" width="100%" alt="Gizem İlayda Koz — Computer Engineer" />
 
 <p>
-  <strong>Backend Development &amp; AI-Powered Applications</strong><br />
+  <strong>Applied AI Engineer | Backend Development</strong><br />
   <sub>Istanbul, Türkiye</sub>
 </p>
 
@@ -16,6 +16,8 @@
 </p>
 
 <p>
+  <a href="#focus">Focus</a>
+  &nbsp; · &nbsp;
   <a href="#about">About</a>
   &nbsp; · &nbsp;
   <a href="#projects">Projects</a>
@@ -33,17 +35,35 @@
 
 </div>
 
+<a id="focus"></a>
+
+## ✦ Core Focus
+
+Designing intelligent applications with LLMs, hybrid RAG pipelines, and ML inference services backed by clean, scalable backend architectures.
+
+<p>
+  <img src="https://img.shields.io/badge/LLM_Applications-7C3AED?style=flat-square" alt="LLM Applications" />
+  <img src="https://img.shields.io/badge/RAG_Systems-7C3AED?style=flat-square" alt="RAG Systems" />
+  <img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Python-25203D?style=flat-square&logo=python&logoColor=C4B5FD" alt="Python" />
+  <img src="https://img.shields.io/badge/Backend_Development-25203D?style=flat-square" alt="Backend Development" />
+  <img src="https://img.shields.io/badge/REST_APIs-25203D?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/PostgreSQL-25203D?style=flat-square&logo=postgresql&logoColor=C4B5FD" alt="PostgreSQL" />
+</p>
+
+<br />
+
 <a id="about"></a>
 
 ## ✦ About Me
 
-I'm **Gizem**, a Computer Engineering graduate focused on **backend development and AI-powered applications**. I enjoy turning ideas into working applications and building the services and data flows that support them.
+I'm **Gizem**, a Computer Engineer building at the intersection of **Applied AI** and **Backend Engineering**. I enjoy taking ideas from data and model experimentation all the way to reliable APIs, relational data layers, and end-user products.
 
-My projects bring together **C#/.NET, Java/Spring Boot, relational databases, and AI integrations**. I aim to develop practical backend solutions and integrate AI where it adds meaningful value to the user experience.
+Across my work, I combine **Python-based AI systems** (**LangChain, Gemini & OpenAI APIs, ChromaDB, PyTorch, Hugging Face, FastAPI**) with **production backend stacks** (**C#/.NET, Java/Spring Boot, PostgreSQL, SQL Server, Docker**) — from hybrid RAG assistants with intent routing to multi-tenant SaaS platforms with strict row-level isolation.
 
-**Currently exploring:** API design · Database performance · LLM integration · RAG
+**Currently focusing on:** Agentic workflows & tool routing · LLM evaluation & guardrails · Hybrid RAG & vector search · Multi-tenant backend systems
 
-I share technical notes and lessons from my projects on [Medium](https://medium.com/@gizemkoz).
+I also share engineering notes and practical takeaways from my projects on [Medium](https://medium.com/@gizemkoz).
 
 <br />
 
@@ -53,19 +73,46 @@ I share technical notes and lessons from my projects on [Medium](https://medium.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 📊 E-Commerce Analytics Engine
+
+**Multi-Tenant E-Commerce Analytics SaaS** &nbsp;·&nbsp; 2026 &nbsp;·&nbsp; ⭐ Featured
+
+Unifies orders, returns, product revenue share, and customer cohorts across **6 marketplaces** (Shopify, Trendyol, Hepsiburada, ikas, WooCommerce, Etsy) and CSV imports into one analytics platform. Engineered with **PostgreSQL 18 `FORCE RLS`** for strict tenant isolation, **idempotent webhook billing & payment state machines**, versioned **HTTP `ETag` caching**, and structured observability.
+
+**Built with**
+
+<img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
+<img src="https://img.shields.io/badge/Dapper-68217A?style=flat-square" alt="Dapper" />
+<img src="https://img.shields.io/badge/PostgreSQL_18_(RLS)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL 18 RLS" />
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+
+<br />
+<br />
+
+<a href="https://github.com/gismo-o/ecommerce-analytics-engine">
+  <img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View E-Commerce Analytics Engine repository" />
+</a>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌿 SkinShelf
 
-**AI-Assisted Skincare Application**
+**Context-Aware AI Skincare Platform** &nbsp;·&nbsp; 2026
 
-A mobile application for organizing skincare products and supporting personalized routines with AI-assisted guidance.
+Connects a user's digital product cabinet, ingredient compatibility checks, and AM/PM routine history to **Shelly**, a **Gemini-powered** assistant evaluated across 100 routing scenarios, backed by 67 backend & contract tests, and validated in a 10-day user pilot.
 
 **Built with**
 
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
 <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 
 <br />
@@ -78,23 +125,26 @@ A mobile application for organizing skincare products and supporting personalize
 </td>
 <td width="50%" valign="top">
 
-### 🤖 RAG Chatbot
+### 🤖 Enterprise Hybrid RAG Assistant
 
-**Retrieval-Augmented AI Assistant**
+**Conversational RAG & Intent-Routed Helpdesk** &nbsp;·&nbsp; 2025
 
-A chatbot project that retrieves relevant document context to support AI-generated responses.
+An enterprise digital assistant answering policy and operational queries over internal PDFs and CSVs with session memory, paired with a **fine-tuned Turkish BERT classifier** that detects IT issues and routes them directly into automated ticket creation.
 
-**Focus areas**
+**Built with**
 
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" alt="Retrieval-Augmented Generation" />
-<img src="https://img.shields.io/badge/Document_Retrieval-4338CA?style=flat-square" alt="Document Retrieval" />
-<img src="https://img.shields.io/badge/AI_Integration-6D28D9?style=flat-square" alt="AI Integration" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+<img src="https://img.shields.io/badge/ChromaDB-6D28D9?style=flat-square" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
 
 <br />
 <br />
 
 <a href="https://github.com/gismo-o/x-company-rag-chatbot">
-  <img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View RAG Chatbot repository" />
+  <img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View Enterprise Hybrid RAG Assistant repository" />
 </a>
 
 </td>
@@ -102,47 +152,68 @@ A chatbot project that retrieves relevant document context to support AI-generat
 <tr>
 <td width="50%" valign="top">
 
-### 💼 Portfolio Website
+### 💼 Dynamic Portfolio & Admin CMS
 
-**ASP.NET MVC Application**
+**Layered ASP.NET Core MVC Application** &nbsp;·&nbsp; 2025
 
-A personal portfolio application for presenting projects, technical skills, and professional information.
+A dynamic portfolio and content management web application featuring a protected admin dashboard, Generic Repository architecture, **ASP.NET Core Identity** authentication, **FluentValidation** rules, `AsNoTracking()` read optimization, and soft-delete workflows.
 
 **Built with**
 
 <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
-<img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET MVC" />
+<img src="https://img.shields.io/badge/.NET_9_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC (.NET 9)" />
+<img src="https://img.shields.io/badge/EF_Core-68217A?style=flat-square" alt="Entity Framework Core" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" alt="SQL Server" />
 
 <br />
 <br />
 
 <a href="https://github.com/gismo-o/MyPortfolioMvc">
-  <img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View Portfolio repository" />
+  <img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View Dynamic Portfolio & Admin CMS repository" />
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Interview Project
+### 🎙️ AI 3D Interview Simulator
 
-**Backend Development Project**
+**LLM & Voice-Driven Technical Interview Platform** &nbsp;·&nbsp; 2025
 
-A backend-focused project developed as part of my software development practice.
+Simulates role-specific interviews through an **ASP.NET Core Web API** backend that orchestrates real-time **OpenAI LLM** question generation, **ElevenLabs TTS** voice responses, session persistence in **SQL Server**, and interactive **Unity 3D** avatars.
 
-**Focus area**
+**Built with**
 
-<img src="https://img.shields.io/badge/Backend_Development-4338CA?style=flat-square" alt="Backend Development" />
+<img src="https://img.shields.io/badge/ASP.NET_Core_API-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core Web API" />
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square" alt="OpenAI API" />
+<img src="https://img.shields.io/badge/ElevenLabs_TTS-25203D?style=flat-square" alt="ElevenLabs TTS" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" alt="SQL Server" />
+<img src="https://img.shields.io/badge/Unity-222C37?style=flat-square&logo=unity&logoColor=white" alt="Unity" />
 
 <br />
 <br />
 
 <a href="https://github.com/gismo-o/InterviewProject">
-  <img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View Interview Project repository" />
+  <img src="https://img.shields.io/badge/View_Project-7C3AED?style=flat-square&logo=github&logoColor=white" alt="View AI 3D Interview Simulator repository" />
 </a>
 
 </td>
 </tr>
 </table>
+
+<details>
+<summary><strong>More AI, Machine Learning & Backend Projects</strong></summary>
+
+<br />
+
+| Project | Year | Stack | Highlights |
+| :--- | :---: | :--- | :--- |
+| [**Insurance Pricing ML Service**](https://github.com/gismo-o/ai-sigorta-projesi) · [Live Demo](https://ai-sigorta-projesi.onrender.com) | 2026 | FastAPI · scikit-learn · Pydantic · Docker | Containerized health insurance risk & premium prediction API (87.7% R²) deployed on Render |
+| [**Green Energy Forecasting Engine**](https://github.com/gismo-o/green-energy-app) | 2025 | FastAPI · XGBoost · Streamlit · Plotly | Day-ahead renewable grid ratio forecasting & factory scheduling on 52k+ hourly EPİAŞ records |
+| [**Chest X-Ray Pneumonia Detection**](https://github.com/gismo-o/deep-learning-for-pneumonia) | 2025 | PyTorch · ResNet18 · Grad-CAM · Streamlit | Transfer-learning diagnostic model achieving 97% accuracy, 100% pneumonia recall & 0.997 ROC-AUC |
+| [**Uber Ride Completion Prediction**](https://github.com/gismo-o/kaggle-uber-yolculuk-tamamlama-tahmini) | 2025 | LightGBM · TimeSeriesSplit · SHAP | Cancellation risk pipeline with threshold optimization & explainable feature attribution (0.994 AUC) |
+| [**AI Smart Seller Assistant**](https://github.com/gismo-o/ecommerce-smart-seller-assistant) | 2025 | Python · LightGBM · Gemini API · ElevenLabs | Review sentiment classification paired with LLM strategic recommendations & voice briefings |
+
+</details>
 
 <p align="right">
   <a href="https://github.com/gismo-o?tab=repositories">Explore all repositories →</a>
@@ -154,17 +225,37 @@ A backend-focused project developed as part of my software development practice.
 
 ## ✦ Technologies
 
-Technologies I have used across projects, coursework, and hands-on practice.
+Core languages, frameworks, and data tools I use to build AI-driven services and backend systems.
+
+### AI, LLMs & Machine Learning
+
+**Python · LangChain · Gemini & OpenAI APIs · RAG · ChromaDB · PyTorch · Hugging Face Transformers**  
+**scikit-learn · XGBoost · LightGBM · Pandas · NumPy**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" alt="Retrieval-Augmented Generation" />
+  <img src="https://img.shields.io/badge/ChromaDB-4338CA?style=flat-square" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
 
 ### Backend & Databases
 
-**C# · .NET · Entity Framework Core · Java · Spring Boot · SQL**  
-**PostgreSQL · Microsoft SQL Server · MySQL · Oracle SQL & PL/SQL**
+**C# · .NET · ASP.NET Core · FastAPI · Entity Framework Core · Dapper · Java · Spring Boot**  
+**PostgreSQL (Row-Level Security) · Microsoft SQL Server · MySQL · Oracle SQL & PL/SQL**
 
 <p>
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Entity_Framework_Core-68217A?style=flat-square" alt="Entity Framework Core" />
+  <img src="https://img.shields.io/badge/Dapper-68217A?style=flat-square" alt="Dapper" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -172,44 +263,32 @@ Technologies I have used across projects, coursework, and hands-on practice.
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-### AI & Data
+### Frontend, DevOps & Developer Tools
 
-**Python · LLM Integration · RAG · Pandas · NumPy · scikit-learn**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/LLM_Integration-7C3AED?style=flat-square" alt="LLM Integration" />
-  <img src="https://img.shields.io/badge/RAG-4338CA?style=flat-square" alt="Retrieval-Augmented Generation" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-</p>
-
-### Supporting Technologies
-
-**React Native · TypeScript · Expo · Git · GitHub · Postman**
+**Docker · React Native · TypeScript · Expo · Streamlit · Git · GitHub · Postman**
 
 <p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
 <details>
-<summary><strong>Additional libraries & development environments</strong></summary>
+<summary><strong>Additional libraries, ML tooling & environments</strong></summary>
 
 <br />
 
 | Area | Technologies |
 | :--- | :--- |
-| Data Visualization | Matplotlib, Seaborn |
-| Machine Learning & AI | TensorFlow, Hugging Face |
-| Data Applications | Streamlit |
-| Notebooks | Jupyter, Google Colab |
-| Development Environments | Visual Studio, VS Code, PyCharm |
+| Model Explainability & Tracking | SHAP, Grad-CAM, Weights & Biases (`wandb`) |
+| Deep Learning & NLP | TensorFlow, LSTM / GRU, Fine-Tuned BERT |
+| Visualization | Plotly, Matplotlib, Seaborn, Power BI |
+| Packaging & Environments | `uv`, Jupyter, Google Colab, Visual Studio, VS Code, PyCharm |
 
 </details>
 
@@ -223,24 +302,22 @@ Technologies I have used across projects, coursework, and hands-on practice.
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 AI & Technology Academy
+### 🎓 Bootcamps & Community
 
-Scholarship recipient at the **Artificial Intelligence and Technology Academy**, with training and project work covering:
-
-- Python and SQL.
-- Data analysis and visualization.
-- AI-powered applications.
+- **AI & Technology Academy (YZTA):** Scholarship recipient; Product Owner on **SkinShelf** (2026 Bootcamp) & Datathon participant.
+- **Akbank GenAI & Miuul AI Camps:** Built hybrid RAG, prompt engineering, and end-to-end ML applications.
+- **Kaggle Türkiye Community:** Curated open-source study modules on data analytics and ML mathematics.
 
 </td>
 <td width="50%" valign="top">
 
 ### ☁️ Google Cloud Labs
 
-Completed hands-on labs in data and cloud technologies, including:
+Completed hands-on labs across cloud data pipelines, serverless deployment, and generative AI tooling:
 
-- BigQuery and Dataflow.
-- Cloud Run and Datastream.
-- Vertex AI.
+- **Vertex AI** for generative & ML workflows.
+- **BigQuery** and **Dataflow** for analytics pipelines.
+- **Cloud Run** and **Datastream** for cloud services.
 
 [View Google Cloud learning profile →](https://komtas.qwiklabs.com/public_profiles/1b94d6ae-fe44-4682-977a-2986c0664b47)
 
@@ -249,8 +326,6 @@ Completed hands-on labs in data and cloud technologies, including:
 </table>
 
 <br />
-
-<a id="certificates"></a>
 
 <a id="certificates"></a>
 
@@ -429,7 +504,7 @@ Completed hands-on labs in data and cloud technologies, including:
 
 ### Let's Connect
 
-For opportunities or project collaboration, reach out on LinkedIn.
+Open to **Applied AI Engineer** and **Backend Developer** roles, technical discussions, and project collaborations.
 
 <a href="https://www.linkedin.com/in/gizemkoz/">
   <img src="https://img.shields.io/badge/Connect_on_LinkedIn-7C3AED?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
