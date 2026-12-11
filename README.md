@@ -337,28 +337,28 @@ Completed hands-on labs across cloud data pipelines, serverless deployment, and 
 <tr>
 <td width="50%" align="center" valign="top">
 
-<a href="https://github.com/user-attachments/assets/bf487d13-7877-43b7-8fe9-7a2d2c42b169">
-  <img src="https://github.com/user-attachments/assets/bf487d13-7877-43b7-8fe9-7a2d2c42b169" alt="2026 certificate 1" width="340" />
+<a href="assets/2026/certificate-01.png">
+  <img src="assets/2026/certificate-01.png" alt="2026 certificate 1" width="340" />
 </a>
 
 <br />
 <br />
 
-<a href="https://github.com/user-attachments/assets/bf487d13-7877-43b7-8fe9-7a2d2c42b169">
+<a href="assets/2026/certificate-01.png">
   <img src="https://img.shields.io/badge/View_Certificate-7C3AED?style=flat-square" alt="View first 2026 certificate" />
 </a>
 
 </td>
 <td width="50%" align="center" valign="top">
 
-<a href="https://github.com/user-attachments/assets/60a3f9b0-91a2-425d-b52e-26fc918040a9">
-  <img src="https://github.com/user-attachments/assets/60a3f9b0-91a2-425d-b52e-26fc918040a9" alt="2026 certificate 2" width="340" />
+<a href="assets/2026/certificate-02.png">
+  <img src="assets/2026/certificate-02.png" alt="2026 certificate 2" width="340" />
 </a>
 
 <br />
 <br />
 
-<a href="https://github.com/user-attachments/assets/60a3f9b0-91a2-425d-b52e-26fc918040a9">
+<a href="assets/2026/certificate-02.png">
   <img src="https://img.shields.io/badge/View_Certificate-7C3AED?style=flat-square" alt="View second 2026 certificate" />
 </a>
 
@@ -374,48 +374,48 @@ Completed hands-on labs across cloud data pipelines, serverless deployment, and 
 <br />
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/6ce271c6-d0f3-4b9a-9abe-61b565fb34aa">
-    <img src="https://github.com/user-attachments/assets/6ce271c6-d0f3-4b9a-9abe-61b565fb34aa" alt="2025 certificate 1" width="300" />
+  <a href="assets/2025/certificate-01.png">
+    <img src="assets/2025/certificate-01.png" alt="2025 certificate 1" width="300" />
   </a>
   &nbsp;
-  <a href="https://github.com/user-attachments/assets/2f91cefe-7d11-458b-b537-0eede6f2af03">
-    <img src="https://github.com/user-attachments/assets/2f91cefe-7d11-458b-b537-0eede6f2af03" alt="2025 certificate 2" width="300" />
+  <a href="assets/2025/certificate-02.png">
+    <img src="assets/2025/certificate-02.png" alt="2025 certificate 2" width="300" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/d5ea9dac-01f9-4dd9-b4a7-ef8a21d983ce">
-    <img src="https://github.com/user-attachments/assets/d5ea9dac-01f9-4dd9-b4a7-ef8a21d983ce" alt="2025 certificate 3" width="300" />
+  <a href="assets/2025/certificate-03.png">
+    <img src="assets/2025/certificate-03.png" alt="2025 certificate 3" width="300" />
   </a>
   &nbsp;
-  <a href="https://github.com/user-attachments/assets/0eaa9da3-eca1-4ba1-9814-ce06989d0cc4">
-    <img src="https://github.com/user-attachments/assets/0eaa9da3-eca1-4ba1-9814-ce06989d0cc4" alt="2025 certificate 4" width="300" />
+  <a href="assets/2025/certificate-04.png">
+    <img src="assets/2025/certificate-04.png" alt="2025 certificate 4" width="300" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/e645c45d-5a36-4994-b239-89bac93f0c80">
-    <img src="https://github.com/user-attachments/assets/e645c45d-5a36-4994-b239-89bac93f0c80" alt="2025 certificate 5" width="300" />
+  <a href="assets/2025/certificate-05.jpg">
+    <img src="assets/2025/certificate-05.jpg" alt="2025 certificate 5" width="300" />
   </a>
   &nbsp;
-  <a href="https://github.com/user-attachments/assets/bc1fe5d3-44d1-45bf-b31f-3f5d84140e5f">
-    <img src="https://github.com/user-attachments/assets/bc1fe5d3-44d1-45bf-b31f-3f5d84140e5f" alt="2025 certificate 6" width="300" />
+  <a href="assets/2025/certificate-06.png">
+    <img src="assets/2025/certificate-06.png" alt="2025 certificate 6" width="300" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/3197dca2-cf0e-46ee-9c93-28bc8cd3b78c">
-    <img src="https://github.com/user-attachments/assets/3197dca2-cf0e-46ee-9c93-28bc8cd3b78c" alt="2025 certificate 7" width="300" />
+  <a href="assets/2025/certificate-07.png">
+    <img src="assets/2025/certificate-07.png" alt="2025 certificate 7" width="300" />
   </a>
   &nbsp;
-  <a href="https://github.com/user-attachments/assets/c2a5f7b9-7e5a-456d-ad89-8925b17e80db">
-    <img src="https://github.com/user-attachments/assets/c2a5f7b9-7e5a-456d-ad89-8925b17e80db" alt="2025 certificate 8" width="300" />
+  <a href="assets/2025/certificate-08.png">
+    <img src="assets/2025/certificate-08.png" alt="2025 certificate 8" width="300" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/fe5e2914-955f-45dd-9bec-7e79abacff84">
-    <img src="https://github.com/user-attachments/assets/fe5e2914-955f-45dd-9bec-7e79abacff84" alt="2025 certificate 9" width="300" />
+  <a href="assets/2025/certificate-09.png">
+    <img src="assets/2025/certificate-09.png" alt="2025 certificate 9" width="300" />
   </a>
 </p>
 
@@ -427,22 +427,22 @@ Completed hands-on labs across cloud data pipelines, serverless deployment, and 
 <br />
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/05eb1e9e-529d-40e2-937c-dfedcec2acfc">
-    <img src="https://github.com/user-attachments/assets/05eb1e9e-529d-40e2-937c-dfedcec2acfc" alt="2024 certificate 1" width="300" />
+  <a href="assets/2024/certificate-01.png">
+    <img src="assets/2024/certificate-01.png" alt="2024 certificate 1" width="300" />
   </a>
   &nbsp;
-  <a href="https://github.com/user-attachments/assets/d0bab8e9-4bd1-4c5c-b8ee-bbdf41d47a7d">
-    <img src="https://github.com/user-attachments/assets/d0bab8e9-4bd1-4c5c-b8ee-bbdf41d47a7d" alt="2024 certificate 2" width="300" />
+  <a href="assets/2024/certificate-02.png">
+    <img src="assets/2024/certificate-02.png" alt="2024 certificate 2" width="300" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/86f74904-0518-49b2-9fa8-8ff84f0de8ba">
-    <img src="https://github.com/user-attachments/assets/86f74904-0518-49b2-9fa8-8ff84f0de8ba" alt="2024 certificate 3" width="300" />
+  <a href="assets/2024/certificate-03.png">
+    <img src="assets/2024/certificate-03.png" alt="2024 certificate 3" width="300" />
   </a>
   &nbsp;
-  <a href="https://github.com/user-attachments/assets/df917fa8-c080-4c4a-933f-2dc8c8531b45">
-    <img src="https://github.com/user-attachments/assets/df917fa8-c080-4c4a-933f-2dc8c8531b45" alt="2024 certificate 4" width="300" />
+  <a href="assets/2024/certificate-04.png">
+    <img src="assets/2024/certificate-04.png" alt="2024 certificate 4" width="300" />
   </a>
 </p>
 
@@ -454,28 +454,28 @@ Completed hands-on labs across cloud data pipelines, serverless deployment, and 
 <br />
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/479a3aac-7570-4616-b38f-83225badefba">
-    <img src="https://github.com/user-attachments/assets/479a3aac-7570-4616-b38f-83225badefba" alt="2023 certificate 1" width="300" />
+  <a href="assets/2023/certificate-01.png">
+    <img src="assets/2023/certificate-01.png" alt="2023 certificate 1" width="300" />
   </a>
   &nbsp;
-  <a href="https://github.com/user-attachments/assets/969694bb-2c4a-4f29-b50c-c891d2d152d6">
-    <img src="https://github.com/user-attachments/assets/969694bb-2c4a-4f29-b50c-c891d2d152d6" alt="2023 certificate 2" width="300" />
+  <a href="assets/2023/certificate-02.png">
+    <img src="assets/2023/certificate-02.png" alt="2023 certificate 2" width="300" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/42d79b48-7ae5-4fba-8d1a-69deca036005">
-    <img src="https://github.com/user-attachments/assets/42d79b48-7ae5-4fba-8d1a-69deca036005" alt="2023 certificate 3" width="300" />
+  <a href="assets/2023/certificate-03.png">
+    <img src="assets/2023/certificate-03.png" alt="2023 certificate 3" width="300" />
   </a>
   &nbsp;
-  <a href="https://github.com/user-attachments/assets/50dabc97-38e9-4da4-bf68-1e389fa50c8f">
-    <img src="https://github.com/user-attachments/assets/50dabc97-38e9-4da4-bf68-1e389fa50c8f" alt="2023 certificate 4" width="300" />
+  <a href="assets/2023/certificate-04.jpg">
+    <img src="assets/2023/certificate-04.jpg" alt="2023 certificate 4" width="300" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/53042179-1826-4be0-813c-85de0e430b40">
-    <img src="https://github.com/user-attachments/assets/53042179-1826-4be0-813c-85de0e430b40" alt="2023 certificate 5" width="300" />
+  <a href="assets/2023/certificate-05.png">
+    <img src="assets/2023/certificate-05.png" alt="2023 certificate 5" width="300" />
   </a>
 </p>
 
@@ -487,8 +487,8 @@ Completed hands-on labs across cloud data pipelines, serverless deployment, and 
 <br />
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/8b8609b0-495b-436b-a8a6-1a9bd40a12f7">
-    <img src="https://github.com/user-attachments/assets/8b8609b0-495b-436b-a8a6-1a9bd40a12f7" alt="2022 certificate" width="300" />
+  <a href="assets/2022/certificate-01.png">
+    <img src="assets/2022/certificate-01.png" alt="2022 certificate" width="300" />
   </a>
 </p>
 
