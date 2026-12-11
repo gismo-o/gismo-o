@@ -335,36 +335,152 @@ Completed hands-on labs across cloud data pipelines, serverless deployment, and 
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 
-<a href="assets/2026/certificate-01.png">
-  <img src="assets/2026/certificate-01.png" alt="2026 certificate 1" width="340" />
+<a href="assets/2026/yzta-data-science-graduation.png">
+  <img src="assets/2026/yzta-data-science-graduation.png" alt="YZTA Veri Bilimi Eğitim Programı Mezuniyet Belgesi" width="260" />
 </a>
 
 <br />
 <br />
 
-<a href="assets/2026/certificate-01.png">
-  <img src="https://img.shields.io/badge/View_Certificate-7C3AED?style=flat-square" alt="View first 2026 certificate" />
+<a href="assets/2026/yzta-data-science-graduation.png">
+  <img src="https://img.shields.io/badge/YZTA_Graduation-7C3AED?style=flat-square" alt="View YZTA Graduation Certificate" />
 </a>
 
 </td>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 
 <a href="assets/2026/certificate-02.png">
-  <img src="assets/2026/certificate-02.png" alt="2026 certificate 2" width="340" />
+  <img src="assets/2026/certificate-02.png" alt="MultiGroup Zero2End Machine Learning Certificate of Excellence" width="260" />
 </a>
 
 <br />
 <br />
 
 <a href="assets/2026/certificate-02.png">
-  <img src="https://img.shields.io/badge/View_Certificate-7C3AED?style=flat-square" alt="View second 2026 certificate" />
+  <img src="https://img.shields.io/badge/Zero2End_ML-7C3AED?style=flat-square" alt="View Zero2End Machine Learning Certificate" />
+</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<a href="assets/2026/certificate-01.png">
+  <img src="assets/2026/certificate-01.png" alt="Google Cloud Introduction to Data Engineering" width="260" />
+</a>
+
+<br />
+<br />
+
+<a href="assets/2026/certificate-01.png">
+  <img src="https://img.shields.io/badge/Google_Cloud_DE-7C3AED?style=flat-square" alt="View Google Cloud Data Engineering Certificate" />
 </a>
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <a href="https://coursera.org/share/e5c4675d4af866b2ddbe9c0b404370e2">
+    <img src="https://img.shields.io/badge/Coursera_·_Google_Advanced_Data_Analytics_Badge-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Verify Google Advanced Data Analytics Badge on Coursera" />
+  </a>
+</p>
+
+<details>
+<summary><strong>2026 · Google &amp; Coursera Data Analytics / ML Modules</strong> &nbsp;·&nbsp; 11 certificates</summary>
+
+<br />
+
+<p align="center">
+  <a href="https://coursera.org/share/e5c4675d4af866b2ddbe9c0b404370e2">
+    <img src="https://img.shields.io/badge/Verify_Specialization_Badge_on_Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white" alt="Verify Specialization Badge on Coursera" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://coursera.org/verify/N64FSW6ROZ55">
+    <img src="assets/2026/coursera/01-foundations-data-everywhere.png" alt="Foundations: Data, Data, Everywhere" width="300" />
+  </a>
+  &nbsp;
+  <a href="https://coursera.org/verify/G6AITDZ6H562">
+    <img src="assets/2026/coursera/02-ask-questions-data-decisions.png" alt="Ask Questions to Make Data-Driven Decisions" width="300" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://coursera.org/verify/ATRAP13FM9AU">
+    <img src="assets/2026/coursera/03-prepare-data-exploration.png" alt="Prepare Data for Exploration" width="300" />
+  </a>
+  &nbsp;
+  <a href="https://coursera.org/verify/5O9VLL7O25DY">
+    <img src="assets/2026/coursera/04-process-data-dirty-to-clean.png" alt="Process Data from Dirty to Clean" width="300" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://coursera.org/verify/OHDTFRRX4Q07">
+    <img src="assets/2026/coursera/05-analyze-data-answer-questions.png" alt="Analyze Data to Answer Questions" width="300" />
+  </a>
+  &nbsp;
+  <a href="https://coursera.org/verify/LL7GY7A4JUBE">
+    <img src="assets/2026/coursera/06-get-started-with-python.png" alt="Get Started with Python" width="300" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://coursera.org/verify/RRV5F6X41KEV">
+    <img src="assets/2026/coursera/07-go-beyond-the-numbers.png" alt="Go Beyond the Numbers: Translate Data into Insights" width="300" />
+  </a>
+  &nbsp;
+  <a href="https://coursera.org/verify/HQS7XLGTERTI">
+    <img src="assets/2026/coursera/08-power-of-statistics.png" alt="The Power of Statistics" width="300" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://coursera.org/verify/S98FVK13V3ZD">
+    <img src="assets/2026/coursera/09-regression-analysis.png" alt="Regression Analysis: Simplify Complex Data Relationships" width="300" />
+  </a>
+  &nbsp;
+  <a href="https://coursera.org/verify/4DLLWER2ZMZG">
+    <img src="assets/2026/coursera/10-nuts-and-bolts-ml.png" alt="The Nuts and Bolts of Machine Learning" width="300" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://coursera.org/verify/WQ6GBGEVQ5GB">
+    <img src="assets/2026/coursera/11-google-advanced-data-capstone.png" alt="Google Advanced Data Analytics Capstone" width="300" />
+  </a>
+</p>
+
+</details>
+
+<details>
+<summary><strong>2026 · YZTA Entrepreneurship &amp; Business Trainings</strong> &nbsp;·&nbsp; 4 certificates</summary>
+
+<br />
+
+<p align="center">
+  <a href="assets/2026/entrepreneurship/01-temel-girisimcilik.png">
+    <img src="assets/2026/entrepreneurship/01-temel-girisimcilik.png" alt="Temel Girişimcilik Eğitimi Tamamlama Belgesi" width="300" />
+  </a>
+  &nbsp;
+  <a href="assets/2026/entrepreneurship/02-finans.png">
+    <img src="assets/2026/entrepreneurship/02-finans.png" alt="Girişimciler İçin Finans Eğitimi Sertifikası" width="300" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="assets/2026/entrepreneurship/03-hukuk.png">
+    <img src="assets/2026/entrepreneurship/03-hukuk.png" alt="Girişimciler İçin Hukuk Eğitimi Sertifikası" width="300" />
+  </a>
+  &nbsp;
+  <a href="assets/2026/entrepreneurship/04-insan-kaynaklari.png">
+    <img src="assets/2026/entrepreneurship/04-insan-kaynaklari.png" alt="Girişimciler İçin İnsan Kaynakları Eğitimi Sertifikası" width="300" />
+  </a>
+</p>
+
+</details>
 
 ### Previous Years
 
