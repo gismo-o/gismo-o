@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rounded&color=0%3A17132B%2C50%3A312E81%2C100%3A6D28D9&height=95&section=header&text=Gizem%20%C4%B0layda%20Koz&fontSize=34&fontColor=ffffff&fontAlignY=42&desc=Computer%20Engineer&descSize=20&descAlignY=75" width="100%" alt="Gizem İlayda Koz — Computer Engineer" />
 
 <p>
-  <strong>Applied AI Engineer | Backend Development</strong><br />
+  <strong>Applied AI & ML Engineer</strong><br />
   <sub>Istanbul, Türkiye</sub>
 </p>
 
